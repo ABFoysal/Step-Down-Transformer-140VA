@@ -1,0 +1,4 @@
+test,primary_V,primary_A,secondary_V,input_W,source,status
+OC_design_context,220,,35.76,,Report page 3,Primary voltage conflicts with page 4
+OC_test_summary,30,0.2,35.76,3,Report page 4,Same OC result with inconsistent excitation
+SC_test_summary,30,0.91,,25,Report page 4,Current recorded as primary and rated basis uncertain

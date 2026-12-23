@@ -1,0 +1,2 @@
+primary_V,secondary_V,secondary_A,frequency_Hz,core_cm2,turns_per_V,primary_turns,secondary_turns,alternate_turns
+220,35,4,50,12.8,3.28,722,115,105
